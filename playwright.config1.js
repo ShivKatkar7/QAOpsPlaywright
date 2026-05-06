@@ -29,15 +29,13 @@ const config = defineConfig({
       }
     },
     {
-      name: 'safari',
+      name : 'safari',
       use: {
-        headless: true,
-        browserName: 'webkit',
-        screenshot: 'only-on-failure',
-        trace: 'on-first-retry',
-        video: 'retain-on-failure',
-        videoDir: 'test-results/videos',
-        ...devices['iPhone 14 Plus']
+        browserName : 'webkit',
+        headless : true,
+        screenshot : 'off',
+        trace : 'on',//off,on 
+        ...devices['iPhone 11'],    
       }
     }
   ]
